@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Roche-Ann Mapait — Projects</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>
+  const savedTheme = localStorage.getItem('theme');
+  if (savedTheme === 'dark') { document.documentElement.classList.add('dark-mode'); }
+</script>
+</head>
+<body>
+
+<button class="menu-toggle" id="menuToggle" aria-label="Open Menu">
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+</button>
+<div class="overlay" id="overlay"></div>
+
+<aside class="sidebar" id="sidebar">
+  <div class="profile-wrap">
+    <img src="profile.jpg" alt="Roche-Ann Mapait" class="profile-img" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 200 200%22><rect width=%22200%22 height=%22200%22 fill=%22%23E3D5D0%22/><text x=%22100%22 y=%22122%22 font-family=%22Inter,Arial,sans-serif%22 font-size=%2268%22 font-weight=%22600%22 fill=%22%23C2593F%22 text-anchor=%22middle%22>RM</text></svg>';">
+    <h2 class="profile-name">Roche-Ann Mapait</h2>
+    <p class="profile-role">Full Stack Dev</p>
+  </div>
+
+  <div class="toggle-container">
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle Dark Mode">
+      <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+      <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+    </button>
+    <button class="sound-toggle" id="soundToggle" aria-label="Toggle Sound">
+      <svg class="sound-on-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path><path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path></svg>
+      <svg class="sound-off-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><line x1="23" y1="9" x2="17" y2="15"></line><line x1="17" y1="9" x2="23" y2="15"></line></svg>
+    </button>
+  </div>
+
+  <div class="sidebar-widget">
+    <span class="widget-label">Currently Building</span>
+    <span class="widget-title">Portfolio Website V2</span>
+  </div>
+
+  <nav class="nav-links">
+    <a href="index.html">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg> Home
+    </a>
+    <a href="experience.html">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg> Experience
+    </a>
+    <a href="skills.html">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg> Skills
+    </a>
+    <a href="projects.html" class="active">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg> Projects
+    </a>
+    <a href="certifications.html">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg> Certifications
+    </a>
+    <a href="hobbies.html">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg> Hobbies
+    </a>
+    <a href="contact.html">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg> Contact
+    </a>
+  </nav>
+
+  <div class="social-grid">
+    <a href="mailto:roche.mapait@gmail.com" title="Email">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+    </a>
+    <a href="https://www.linkedin.com/in/roche-annmapait" target="_blank" title="LinkedIn">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+    </a>
+    <a href="https://github.com/Roche-Ann" target="_blank" title="GitHub">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+    </a>
+  </div>
+  <div class="local-time" id="clock">--:--:--</div>
+</aside>
+
+<main class="main-content">
+  <span class="section-label">Portfolio</span>
+  <h2 class="section-title">Projects</h2>
+  
+  <div class="project">
+    <h3>UMAN — Web-Based Utilities Management System</h3>
+    <p class="project-meta">Capstone Project · Bestlink College · 2025–2026</p>
+    <p><strong>Role:</strong> System Developer & Project Manager (Team of 6). <strong>Result:</strong> Defended September 12, 2026 — Passed.</p>
+    <h4>The Problem</h4>
+    <p>Local government units usually track public infrastructure on paper or scattered spreadsheets. Because of this, maintenance is always reactive—work orders get lost, and residents don't know when their reports will be fixed.</p>
+    <h4>What I Did</h4>
+    <p>I wore two hats. As the project manager, I ran our Agile Scrum workflow and kept the team on track. As a developer, I built the UPAD API integration, fixed UI issues across the resident and admin dashboards, and helped test the final system.</p>
+    <div class="tech-grid"><span class="tech-item">Monolithic Web App</span><span class="tech-item">Core PHP</span><span class="tech-item">MySQL</span><span class="tech-item">Bootstrap</span><span class="tech-item">cPanel</span></div>
+  </div>
+
+  <div class="project">
+    <h3>Personal Portfolio Website</h3>
+    <p class="project-meta">Personal Project · 2026</p>
+    <p><strong>Role:</strong> Frontend Developer & UI Designer.</p>
+    <h4>What I Built</h4>
+    <p>I built this portfolio from scratch instead of using a generic template. I wanted a clean, modern layout that puts my projects and experience front and center without feeling cluttered.</p>
+    <h4>Key Features</h4>
+    <ul>
+      <li><strong>Custom Theme Toggle:</strong> Added a dark/light mode switch with a smooth animation that expands from where you click.</li>
+      <li><strong>State Persistence:</strong> Used <code>localStorage</code> so the site remembers your theme preference if you refresh.</li>
+      <li><strong>Tabbed Navigation:</strong> Built a single-page application feel with vanilla JavaScript so you can switch sections instantly without loading new pages.</li>
+      <li><strong>Responsive Layout:</strong> Used CSS Grid and Flexbox to make sure everything looks good on phones, tablets, and desktops.</li>
+      <li><strong>Web Audio API:</strong> Synthesized subtle UI click sounds directly in the browser (with a mute button).</li>
+    </ul>
+    <div class="tech-grid"><span class="tech-item">HTML5</span><span class="tech-item">CSS3</span><span class="tech-item">JavaScript</span><span class="tech-item">View Transitions API</span><span class="tech-item">Web Audio API</span></div>
+  </div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
